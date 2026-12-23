@@ -2,33 +2,40 @@ name: Deploy Quartz site to GitHub Pages
 
 on:
   push:
-  branches: [main]
-workflow_dispatch:
-  
-  permissions:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
   contents: read
-pages: write
-id-token: write
+  pages: write
+  id-token: write
 
 concurrency:
   group: pages
-cancel-in-progress: false
+  cancel-in-progress: false
 
 jobs:
   build:
-  runs-on: ubuntu-latest
-steps:
-  - uses: actions/checkout@v7
-with:
-  fetch-depth: 0
-- uses: r-lib/actions/setup-r@v2
-- name: Installa pacchetti R
-shell: Rscript {0}
-run: install.packages(c("igraph", "stringr"))
-- name: Genera network plot per voce
-run: |
-  Rscript scripts/build_networks.R
-Rscript scripts/attach_plots.R
-- uses: quartz-community/action@v1
-with:
-  upload-pages-artifact: true
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+
+      - uses: r-lib/actions/setup-r@v2
+
+      - name: Installa dipendenze R e di sistema
+        uses: r-lib/actions/setup-r-dependencies@v2
+        with:
+          packages: |
+            any::igraph
+            any::stringr
+
+      - name: Genera network plot per voce
+        run: |
+          Rscript scripts/build_networks.R
+          Rscript scripts/attach_plots.R
+
+      - uses: quartz-community/action@v1
+        with:
+          upload-pages-artifact: true
