@@ -24,9 +24,12 @@ jobs:
 
       - uses: r-lib/actions/setup-r@v2
 
-      - name: Installa pacchetti R
-        shell: Rscript {0}
-        run: install.packages(c("igraph", "stringr"))
+      - name: Installa dipendenze R e di sistema
+        uses: r-lib/actions/setup-r-dependencies@v2
+        with:
+          packages: |
+            any::igraph
+            any::stringr
 
       - name: Genera network plot per voce
         run: |
