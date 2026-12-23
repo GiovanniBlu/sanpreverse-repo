@@ -1,0 +1,16 @@
+## Casinò dell'Afterlife
+
+Casinò a tema infernale con personale tiefling, a circa un giorno di viaggio da Athkatla. Appartiene a [[Quentin Tascastretta]] e fa da copertura a un sistema più ampio di riciclaggio e debitori trasformati in schiavi.
+
+- **Struttura**: sala da gioco con tavoli di blackjack e poker, torneo di carte, arena con spettacoli di yuan-ti e velociraptor, celle vicino alla sala di controllo, ufficio di Quentin e caveau con una statua di minotauro che fa da guardiano.
+- **Rapina**: il gruppo ha portato via 8.000 monete d'oro, la statua d'oro [[statua di Erinni]], effetti personali degli ospiti e i documenti di Quentin. Ha tenuto un mantello fluttuante, una spada magica e un Anello Scudo della Mente.
+- **Conseguenze**: Quentin è stato portato via come ostaggio. Dopo la rapina, [[Tristano De Sica]], che era presente al tavolo da gioco insieme a [[Maximiliano Figlio di Boldo]], è diventato un contatto politico del gruppo.
+- **Stato**: ripulito, ma il casinò ha ancora il suo personale. Non si sa cosa ne sia stato dopo la partenza di Quentin.
+
+| Sessione e giorno             | Chi la incontra                                                 | Cosa accade                                                                                                                                                                                                                                                                                            |
+| ----------------------------- | --------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| [[Sessione 4]] · giorni 19–21 | [[Branda Tharallyn]], Gnomu, [[Sasha Kuzan]], Rumaakh, Alocasio | Dopo otto-dieci ore di carrozza entrano, giocano e si infiltrano. [[Gnomu Cognomu]] e [[Alocasio Cortez]] finiscono in cella. [[Ruumakh]] scatena una rissa nell'arena. Poi sconfiggono Quentin, svuotano il caveau e escono con lui in ostaggio, usando l'identità della dottoressa Frangia Bigodhyn. |
+| [[Sessione 6]] · giorni 21–22 | Il gruppo dell'Afterlife, Verity                                | Torna solo come tema: la spartizione del bottino e l'interrogatorio di Quentin, che rivela la copertura del casinò.                                                                                                                                                                                    |
+| [[Sessione 10]] · giorno 19   | Alocasio, Gnomu                                                 | Riconoscono De Sica e Boldi, già visti all'Afterlife.                                                                                                                                                                                                                                                  |
+
+Il casinò è stato visitato solo nella sessione 4.
