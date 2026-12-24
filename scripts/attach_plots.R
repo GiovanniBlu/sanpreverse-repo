@@ -33,3 +33,6 @@ for (f in md_files) {
   
   writeLines(paste0(txt, md_img), f, useBytes = TRUE)
 }
+
+cat("PNG trovati in content/plots:", length(list.files("content/plots", pattern = "\\.png$")), "\n")
+cat("Primi file PNG:", paste(head(list.files("content/plots", pattern = "\\.png$"), 5), collapse = ", "), "\n")
