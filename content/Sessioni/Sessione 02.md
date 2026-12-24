@@ -34,7 +34,7 @@ Nota di contesto: **Tiamat** è una potente divinità draconica associata ai dra
 
 Il gruppo aggiorna Alocasio su quanto accaduto al monastero i giorni precedenti. A questo punto torna anche il dubbio emerso nella sessione precedente: è curioso che [[Reginald]], l’orangoide a cui si sta cercando di consegnare l’uovo, sia un cittadino di [[Athkatla]], dove l’uso della magia è fortemente limitato e consentito soltanto a pochi soggetti fidati.
 
-La tana di Zanna Bianca
+### La tana di Zanna Bianca
 
 Dopo il riposo, il gruppo scopre che Koboldo City è stata distrutta e ricoperta di ghiaccio, probabilmente da Zanna Bianca. I personaggi recuperano alcune risorse e decidono di entrare nella tana del drago, che in quel momento è fuori a caccia.
 
@@ -47,7 +47,7 @@ Quando, riprende i sensi, comprende cosa è successo mentre era incosciente, Pol
 Nel clima festoso, Gnomu accetta le lusinghe di un Poldo brillo e si unisce alla tribù dei Pun Pun, suggellando la decisione con un grande tatuaggio sul collo.
 
 
-La porta misteriosa e fine sessione
+### La porta misteriosa e fine sessione
 
 Dopo un riposo lungo, al mattino il gruppo discute su come proseguire. Le possibilità considerate sono raggiungere direttamente Athkatla, esplorare le miniere naniche, indagare su una misteriosa porta chiusa da secoli oppure tornare indietro. Il gruppo sceglie inizialmente di provare ad aprire la porta. Sulla porta di pietra, raffigurante un nano barbuto con una sorta di bocca della verità e un foro abbastanza grande da infilarvi un braccio, è incisa una frase:
 
@@ -56,10 +56,3 @@ Dopo un riposo lungo, al mattino il gruppo discute su come proseguire. Le possib
 Quando provano ad aprirla, una voce rimbomba: *«Le parole sono vento, offri il tuo pegno»*. Il gruppo discute diverse interpretazioni, ma non trova una soluzione e rinuncia per il momento ad aprire la porta.
 
 La sessione si chiude con il gruppo nuovamente incerto su quale strada prendere per proseguire il viaggio verso Athkatla.
-
-    
-
--   
-    
-
-**

@@ -54,10 +54,6 @@ Su quest’ultimo oggetto c’è però una precisazione: soltanto Verity sarà i
 
 ### Benvenuti all’Afterlife
 
-  
-
-
-
 Dopo otto-dieci ore di viaggio in carrozza, i nostri raggiungono il Casinò dell’Afterlife.
 
 Lungo il tragitto provano a elaborare un piano, senza riuscire a quagliare granché. Decidono quindi di entrare tutti insieme e capire direttamente sul posto cosa fare. Un metodo ormai abbastanza collaudato, quantomeno nelle intenzioni. Cambiano parte del denaro in fiches. Gnomu infila tra le monete consegnate al cambio un ragnetto famiglio, che gli permetterà, entrando in trance, di dare un’occhiata al caveau.
@@ -90,9 +86,6 @@ Gnomu e Alocasio si giocano l’ingresso al torneo. Il druido suggerisce allo gn
 Perdono pure, nonostante una succulenta scala al River. L’utilizzo illegale della magia nel casinò procura loro un immediato trasferimento nelle celle vicine alla sala di controllo.
 
 Nel frattempo Branda utilizza una delle due pergamene donate da Verity per camuffare Sasha da tiefling. Il ladro ruba una chiave a un inserviente, raggiunge la lavanderia e completa il travestimento indossando un’uniforme da guardia. Così agghindato si introduce nel corridoio delle celle e della sicurezza. Passando vicino all’ufficio di Quentin, lo sente parlare apparentemente da solo. Sasha raggiunge anche la sala di controllo, ma viene garbatamente allontanato nonostante l’aspetto da tiefling. Riesce comunque a scoprire che due sconosciuti sono finiti in gattabuia.
-
-  
-
 ### Ruumakh interpreta il diversivo
 
 Il tizio che fa a stecche per soldi nell’arena fa tanta paura e Ruumakh, quando lo vede si caga e si rifiuta di combattere. Branda dal canto suo continua a cacare il cazzo con sto diversivo perchè sti tacchini li vuole proprio tanto liberare e Ruumakh, che non vuole deludere Branda ma non vuole neanche andare a tankarsi il succhiotto velenoso dell’uomo serpente al centro dell’arena, pensa bene di tirare un coppino al più grosso che vede in giro, cercando di non farsi sgamare, nella speranza di far partire una colluttazione.
@@ -118,8 +111,6 @@ In sei cazzo di secondi.
 La barricata è tale che allo yuan-ti servirebbe un 20 naturale per sfondarla. Il nemico rimane così bloccato nello spogliatoio.
 
 «Ho visto Branda uscire tutta morsicata e ho pensato: quella stanza lì non va bene, bisogna chiuderla. Per fortuna c’erano delle assi. Poi quello da dentro picchiava e io gli ho detto: “Aspetta, che non ho finito”. Non è bello lavorare mentre uno ti muove la porta. Non volevo fargli male, eh. Volevo solo che lui stava di là e i miei amici stavano di qua. Una parete serve a quello. Se poteva uscire dall’altra parte? … C’era un’altra parte?» (Ruumakh a La Gazzetta dell’Amn)
-
-  
 
 Poteva uscire dall’arena? Chissà.
 

@@ -34,6 +34,8 @@ Si indagano i documenti trovati nel cammello dal gruppo di Baltor e nell’uffic
 
  Il gruppo conserva solo i documenti risalenti agli ultimi 3 mesi di tramacci e brucia il resto.
 
+### Verso l'Iron Exchange
+
 L’Iron Exchange è a 7-8 ore di viaggio e il gruppo decide di partire dopo colazione e dopo un passaggio all’armeria e all’erborista (non ricordo cosa abbiano comprato gli altri, dovremmo aver segnato tutto sulla scheda). Il gruppo sa che a capo del mercato c’è [[Lord Malfas]], scacciato da Atkhatla per immoralità e vari illeciti, mentre sa il nome del banditore, [[Fratello Kendall]], che Quentin chiede loro di trattare molto male perché uno stronzo.
 
 All’arrivo al mercato, il gruppo fa prima un passaggio all’accampamento di acquirenti/venditori di schiavi li vicino, plausibilmente molti Duergar rinomati per non avere grosse simpatie per i non-nani (veleggiano bandiere della [[Gilda dei Minatori]]), dove Branda chiacchiera con tale **Ernesto detto Iaku**, halfling vestito di nero con le bretelle e la pipa e armato fino ai denti, che racconta dei personaggi che troveremo nel mercato e si dice lì presente come sicurezza di **Xantalar**, Mind Flyer molto pericoloso.
