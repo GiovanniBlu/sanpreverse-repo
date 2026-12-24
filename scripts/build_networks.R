@@ -78,11 +78,11 @@ for (v in node_names) {
   is_center <- V(sg)$name == v
   v_colors  <- ifelse(is_center, "#E63946", pal[V(sg)$group])
   v_sizes   <- ifelse(is_center, 16, 9)
-  v_frame   <- ifelse(is_center, "#1D3557", "#FFFFFF")
+  v_frame   <- "#0F172A"
 
   out_file <- file.path(out_dir, paste0(slugify(v), ".png"))
   png(out_file, width = 1000, height = 750, res = 140)
-  par(mar = c(1, 1, 3, 1), bg = "#0F172A")
+  par(mar = c(1, 1, 3, 1), bg = "#FFFFFF")
 
   set.seed(42)
   lay <- layout_with_fr(sg)
@@ -94,13 +94,13 @@ for (v in node_names) {
     vertex.frame.color = v_frame,
     vertex.size = v_sizes,
     vertex.label = V(sg)$name,
-    vertex.label.color = "#F8FAFC",
+    vertex.label.color = "#0F172A",
     vertex.label.cex = ifelse(is_center, 0.8, 0.65),
     vertex.label.dist = 1.2,
-    edge.color = "#94A3B8",
+    edge.color = "#64748B",
     edge.arrow.size = 0.45,
     main = paste("Network:", v),
-    col.main = "#F8FAFC",
+    col.main = "#0F172A",
     cex.main = 1.3
   )
   dev.off()
