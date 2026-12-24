@@ -2,7 +2,7 @@ library(igraph)
 library(stringr)
 
 vault_dir <- "vault"
-out_dir   <- "plots"
+out_dir   <- "content/plots"
 dir.create(out_dir, showWarnings = FALSE, recursive = TRUE)
 
 md_files <- list.files(vault_dir, pattern = "\\.md$", recursive = TRUE, full.names = TRUE)
