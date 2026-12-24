@@ -2,7 +2,9 @@
 title: Sanpreverse
 ---
 
-Benvenuto nell'archivio HTML di **Sanpreverse**. Qui trovi le sezioni del vault e i relativi **network plot** generati con R.
+Benvenuto nell'archivio di **Sanpreverse**. Qui trovi le sezioni del vault e i relativi **network plot** generati con R.
+
+Per la cartella Drive della campagna (excel, manuali, riassunti sessioni) [clicca qui](https://drive.google.com/drive/u/4/folders/1eUCkW8qD2QaL1rOSGwYPfcUeLS3WXLV6).
 
 ## Sezioni del vault
 
