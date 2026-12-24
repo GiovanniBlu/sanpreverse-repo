@@ -1,7 +1,7 @@
 library(igraph)
 library(stringr)
 
-vault_dir <- "vault"
+vault_dir <- "content"
 out_dir   <- "content/plots"
 dir.create(out_dir, showWarnings = FALSE, recursive = TRUE)
 
